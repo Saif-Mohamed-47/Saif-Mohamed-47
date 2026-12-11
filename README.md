@@ -12,7 +12,7 @@ Final-year AI & Computer Engineering student in Egypt, graduating in 2027. I bui
 **Sayyad AI** (Python, Playwright). Job discovery and fit scoring: 1.0-5.0 scores with hard-blocker detection, an ATS resume rendered in a headless browser, and IMAP triage of recruiter replies.
 [Code](https://github.com/Saif-Mohamed-47/cv-job-matcher-skill) / [examples](https://github.com/Saif-Mohamed-47/cv-job-matcher-skill/tree/master/examples)
 
-**House Price Prediction** (scikit-learn, FastAPI, React). A Random Forest with R2 0.92 on about 187,000 property listings, served by a FastAPI API with a React front end and API tests.
+**House Price Prediction** (scikit-learn, FastAPI, React). A Random Forest with R² 0.92 on about 187,000 property listings, served by a FastAPI API with a React front end and API tests.
 [Code](https://github.com/Saif-Mohamed-47/house-price-prediction) / [examples](https://github.com/Saif-Mohamed-47/house-price-prediction/tree/main/examples)
 
 **Emotion Recognition from Speech** (TensorFlow, librosa). A CNN over MFCC features, trained on 1,440 RAVDESS clips across 8 emotions, 56.9% on the held-out 20%.
